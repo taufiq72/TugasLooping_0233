@@ -42,5 +42,10 @@ bool cekFibonacci(int n) {
     }
     int a = 0;
     int b = 1;
-    return true;
+    while (a < n) {
+        int temp = a + b;
+        a = b;
+        b = temp;
+    }
+    return (a == n);
 }
