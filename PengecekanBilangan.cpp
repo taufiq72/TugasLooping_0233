@@ -82,6 +82,13 @@ int main() {
                 inputAngka();
                 tampilkanHasilFibonacci();
                 break;
+            case 0:
+                cout << "\nProgram selesai. Sampai jumpa!" << endl;
+                lanjut = false;
+                break;
+            default:
+                cout << "\nError: Kode Tidak Valid!" << endl;
+                break;
         }
     }
     return 0;
