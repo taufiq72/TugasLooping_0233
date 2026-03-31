@@ -73,6 +73,8 @@ int main() {
     bool lanjut = true;
     while (lanjut) {
         tampilkanMenu();
+        switch (pilihan) {
+        }
     }
     return 0;
 }
