@@ -74,6 +74,14 @@ int main() {
     while (lanjut) {
         tampilkanMenu();
         switch (pilihan) {
+            case 1:
+                inputAngka();
+                tampilkanHasilPrima();
+                break;
+            case 2:
+                inputAngka();
+                tampilkanHasilFibonacci();
+                break;
         }
     }
     return 0;
