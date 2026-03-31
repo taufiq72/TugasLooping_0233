@@ -20,3 +20,8 @@ void tampilkanMenu() {
     cout << "Masukkan pilihan (0-2): ";
     cin >> pilihan;
 }
+
+// fungsi logika
+bool cekPrima(int n) {
+    return true;
+}
