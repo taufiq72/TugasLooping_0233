@@ -23,5 +23,8 @@ void tampilkanMenu() {
 
 // fungsi logika
 bool cekPrima(int n) {
+    if (n <= 1) {
+        return false;
+    }
     return true;
 }
