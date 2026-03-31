@@ -49,3 +49,7 @@ bool cekFibonacci(int n) {
     }
     return (a == n);
 }
+
+// prosedur output
+void tampilkanHasilPrima() {
+}
