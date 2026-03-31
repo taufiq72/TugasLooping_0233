@@ -10,3 +10,6 @@ void inputAngka() {
     cout << "Masukkan angka yang ingin dicek: ";
     cin >> angka;
 }
+
+void tampilkanMenu() {
+}
