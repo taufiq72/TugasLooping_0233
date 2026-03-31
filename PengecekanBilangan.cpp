@@ -68,3 +68,11 @@ void tampilkanHasilFibonacci() {
         cout << "Status: " << angka << " TIDAK MASUK Deret Fibonacci" << endl;
     }
 }
+
+int main() {
+    bool lanjut = true;
+    while (lanjut) {
+        tampilkanMenu();
+    }
+    return 0;
+}
