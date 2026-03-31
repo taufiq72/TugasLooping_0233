@@ -52,4 +52,10 @@ bool cekFibonacci(int n) {
 
 // prosedur output
 void tampilkanHasilPrima() {
+    cout << "\n=== HASIL PENGECEKAN ===" << endl;
+    if (cekPrima(angka)) {
+        cout << "Status: " << angka << " ADALAH Bilangan Prima" << endl;
+    } else {
+        cout << "Status: " << angka << " BUKAN Bilangan Prima" << endl;
+    }
 }
