@@ -59,3 +59,6 @@ void tampilkanHasilPrima() {
         cout << "Status: " << angka << " BUKAN Bilangan Prima" << endl;
     }
 }
+
+void tampilkanHasilFibonacci() {
+}
