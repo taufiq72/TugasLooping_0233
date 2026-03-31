@@ -61,4 +61,10 @@ void tampilkanHasilPrima() {
 }
 
 void tampilkanHasilFibonacci() {
+    cout << "\n=== HASIL PENGECEKAN ===" << endl;
+    if (cekFibonacci(angka)) {
+        cout << "Status: " << angka << " MASUK Deret Fibonacci" << endl;
+    } else {
+        cout << "Status: " << angka << " TIDAK MASUK Deret Fibonacci" << endl;
+    }
 }
