@@ -12,4 +12,11 @@ void inputAngka() {
 }
 
 void tampilkanMenu() {
+    cout << "\n=== PROGRAM PENGECEKAN BILANGAN ===" << endl;
+    cout << "1. Cek Bilangan Prima" << endl;
+    cout << "2. Cek Bilangan Fibonacci" << endl;
+    cout << "0. Keluar" << endl;
+    cout << "-----------------------------------" << endl;
+    cout << "Masukkan pilihan (0-2): ";
+    cin >> pilihan;
 }
